@@ -13,7 +13,7 @@ function ARScene() {
       <a-box
         id="box"
         position="0 0 -0.8"
-        color="#4CC3D9"
+        color="#d96f4c"
         scale="0.3 0.3 0.3"
         animation="property: rotation; to: 0 360 0; loop: true; dur: 4000; easing: linear"
       ></a-box>
